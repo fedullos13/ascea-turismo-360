@@ -45,8 +45,8 @@ export type Tone = keyof typeof tones;
 export const home = {
   hero: {
     title: "Ascea Turismo",
-    // foto statica a tutta larghezza, come sul sito attuale: drone QCORE (Drive, cilento_horizon_ascea_2.webp)
-    image: "hero-ascea" as PicName,
+    // foto statica a tutta larghezza: la Scogliera dall'alto, dal sito attuale (sezione dopo "Chi siamo"), scelta da Irene l'11/12/2026
+    image: "hero-scogliera" as PicName,
     subtitle: "La guida ufficiale di Ascea",
     ctaPrimary: { label: "Scopri il progetto", href: "/il-progetto/" },
     ctaSecondary: { label: "Scopri Ascea", href: "/borghi/" },
